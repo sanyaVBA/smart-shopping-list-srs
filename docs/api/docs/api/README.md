@@ -198,4 +198,4 @@
 ## Результат запуска коллекции
 Все 14 тестов пройдены, ошибок нет.
 
-![Run collection](screenshots/run_collection.png)
+![Run collection](screenshots/run_collection.jpg)
