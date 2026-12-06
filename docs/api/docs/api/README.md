@@ -198,4 +198,4 @@
 ## Результат запуска коллекции
 Все 14 тестов пройдены, ошибок нет.
 
-![Run collection](screenshots/run_collection.jpg)
+![Run collection]([screenshots/run_collection.jpg](https://github.com/sanyaVBA/smart-shopping-list-srs/blob/main/docs/api/screenshots/500CBWGnEzdvUm9myJiisyG3uEWxJONzbPX1lqM1ry25imcmyzO3ziXv0H5CgnhZ8Y54mISApIBf2X_r3E1DlHaD.jpg))
